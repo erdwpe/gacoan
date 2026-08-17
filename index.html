@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff3158">
+  <title>Gacoan Bill Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">MIE GACOAN</p>
+        <h1>Bill Calculator<span>🍜</span></h1>
+        <p class="sub">Hitung pesanan + PB1 10% secara otomatis.</p>
+      </div>
+      <button class="reset-btn" id="resetBtn">Reset</button>
+    </header>
+
+    <section class="layout">
+      <div class="menu-panel">
+        <div class="section-head">
+          <h2>Menu</h2>
+          <span id="itemCount">0 item</span>
+        </div>
+
+        <div class="category">
+          <h3>Noodle</h3>
+          <div class="menu-grid">
+            <article class="menu-card noodle" data-id="mie-suit" data-name="Mie Suit">
+              <div class="menu-icon">🍜</div>
+              <div class="menu-info">
+                <strong>Mie Suit</strong><small>Rp10.000</small>
+              </div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+
+            <article class="menu-card noodle" data-id="mie-hompimpa" data-name="Mie Hompimpa">
+              <div class="menu-icon">🌶️</div>
+              <div class="menu-info">
+                <strong>Mie Hompimpa</strong>
+                <select class="level-select">
+                  <option value="1">Lv 1–4 · Rp10.000</option>
+                  <option value="6">Lv 6–8 · Rp10.900</option>
+                </select>
+              </div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+
+            <article class="menu-card noodle" data-id="mie-gacoan" data-name="Mie Gacoan">
+              <div class="menu-icon">🔥</div>
+              <div class="menu-info">
+                <strong>Mie Gacoan</strong>
+                <select class="level-select">
+                  <option value="0">Lv 0–4 · Rp10.000</option>
+                  <option value="6">Lv 6–8 · Rp10.900</option>
+                </select>
+              </div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="category">
+          <h3>Dimsum</h3>
+          <div class="menu-grid">
+            <article class="menu-card" data-id="siomay" data-name="Siomay" data-price="9100">
+              <div class="menu-icon">🥟</div><div class="menu-info"><strong>Siomay</strong><small>Rp9.100</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="udang-rambutan" data-name="Udang Rambutan" data-price="9100">
+              <div class="menu-icon">🍤</div><div class="menu-info"><strong>Udang Rambutan</strong><small>Rp9.100</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="udang-keju" data-name="Udang Keju" data-price="9100">
+              <div class="menu-icon">🧀</div><div class="menu-info"><strong>Udang Keju</strong><small>Rp9.100</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="lumpia-udang" data-name="Lumpia Udang" data-price="9100">
+              <div class="menu-icon">🥠</div><div class="menu-info"><strong>Lumpia Udang</strong><small>Rp9.100</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="pangsit-goreng" data-name="Pangsit Goreng" data-price="10000">
+              <div class="menu-icon">🥟</div><div class="menu-info"><strong>Pangsit Goreng</strong><small>Rp10.000</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="category">
+          <h3>Beverage</h3>
+          <div class="menu-grid">
+            <article class="menu-card" data-id="es-gobak-sodor" data-name="Es Gobak Sodor" data-price="9100">
+              <div class="menu-icon">🥤</div><div class="menu-info"><strong>Es Gobak Sodor</strong><small>Rp9.100</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="es-teklek" data-name="Es Teklek" data-price="6400">
+              <div class="menu-icon">🧋</div><div class="menu-info"><strong>Es Teklek</strong><small>Rp6.400</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="es-sluku-bathok" data-name="Es Sluku Bathok" data-price="6400">
+              <div class="menu-icon">🥤</div><div class="menu-info"><strong>Es Sluku Bathok</strong><small>Rp6.400</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+            <article class="menu-card" data-id="es-petak-umpet" data-name="Es Petak Umpet" data-price="9100">
+              <div class="menu-icon">🍹</div><div class="menu-info"><strong>Es Petak Umpet</strong><small>Rp9.100</small></div>
+              <div class="qty"><button class="minus">−</button><b>0</b><button class="plus">+</button></div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <aside class="bill">
+        <div class="bill-top">
+          <span>Pesanan kamu</span>
+          <span class="receipt-dot">●</span>
+        </div>
+
+        <div id="cart" class="cart empty">
+          <div class="empty-icon">🛒</div>
+          <p>Belum ada pesanan</p>
+          <small>Tekan tombol + pada menu.</small>
+        </div>
+
+        <div class="summary">
+          <div><span>Subtotal</span><strong id="subtotal">Rp0</strong></div>
+          <div><span>PB1 (10%)</span><strong id="tax">Rp0</strong></div>
+          <div class="total-row"><span>Grand Total</span><strong id="grandTotal">Rp0</strong></div>
+          <div class="rounding"><span>Pembulatan</span><span id="rounding">Rp0</span></div>
+        </div>
+
+        <div class="pay-box">
+          <label for="cash">Uang dibayar</label>
+          <input id="cash" inputmode="numeric" placeholder="Rp 0" autocomplete="off">
+          <div class="change"><span>Kembalian</span><strong id="change">Rp0</strong></div>
+        </div>
+
+        <button class="copy-btn" id="copyBtn">Salin Ringkasan</button>
+      </aside>
+    </section>
+
+    <footer>Harga menu dapat kamu ubah langsung di <code>script.js</code>.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
